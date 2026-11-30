@@ -16,6 +16,7 @@ GAMES = {
     "+1 Spider Arm for Eggs": 124807263234597,
     "Steal with Spider Arms": 120413462077800,
     "Cast For Fish!": 131424283721618,
+    "Wake Up An Animal": 122281262593872,
 }
 
 MAKS_HARI = 7                    # tampilkan event yang mulai dalam N hari ke depan
