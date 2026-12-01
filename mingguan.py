@@ -18,6 +18,7 @@ GAMES = {
     "Cast For Fish!": 131424283721618,
     "Wake Up An Animal": 122281262593872,
     "Snipe For Animals": 134649509355224,
+    "Drag An Egg": 129522611302751,
 }
 
 MAKS_HARI = 7                    # tampilkan event yang mulai dalam N hari ke depan
