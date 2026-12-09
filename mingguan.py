@@ -21,6 +21,7 @@ GAMES = {
     "Drag An Egg": 129522611302751,
     "+1 Arise a Shadow": 100162630501347,
     "Anime Pixel Legends": 127888232241302,
+    "Chop a Tree and Grow an Egg": 86473586185495,
 }
 
 MAKS_HARI = 7                    # tampilkan event yang mulai dalam N hari ke depan
