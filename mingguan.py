@@ -22,6 +22,7 @@ GAMES = {
     "+1 Arise a Shadow": 100162630501347,
     "Anime Pixel Legends": 127888232241302,
     "Chop a Tree and Grow an Egg": 86473586185495,
+    "Roll for Cars": 88061837741961,
 }
 
 MAKS_HARI = 7                    # tampilkan event yang mulai dalam N hari ke depan
